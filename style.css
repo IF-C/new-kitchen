@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color: #D3D3D3;
+    background-image: url("BG image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+}
+
+#top-area {
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+#order {
+    display: flex;
+    gap: 10px;
+}
+
+#score {
+    font-size: 24px;
+}
+
+#middle-area {
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#collection-basket {
+    width: 200px;
+    height: 100px;
+    border: 5px solid black;
+    box-sizing: border-box;
+}
+
+#bottom-area {
+    height: 60%;
+    position: relative;
+    overflow: hidden;
+}
+
+.item {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.circle {
+    border-radius: 50%;
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 50px solid;
+}
+
+.star {
+    position: relative;
+    display: block;
+    color: red;
+    width: 0px;
+    height: 0px;
+    border-right: 50px solid transparent;
+    border-bottom: 35px solid;
+    border-left: 50px solid transparent;
+    transform: rotate(35deg);
+}
+.star:before {
+    border-bottom: 40px solid;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    position: absolute;
+    height: 0;
+    width: 0;
+    top: -22.5px;
+    left: -32.5px;
+    display: block;
+    content: '';
+    transform: rotate(-35deg);
+}
+.star:after {
+    position: absolute;
+    display: block;
+    top: 1.5px;
+    left: -52.5px;
+    width: 0px;
+    height: 0px;
+    border-right: 50px solid transparent;
+    border-bottom: 35px solid;
+    border-left: 50px solid transparent;
+    transform: rotate(-70deg);
+    content: '';
+}
